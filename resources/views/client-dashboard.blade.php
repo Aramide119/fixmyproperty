@@ -484,7 +484,7 @@
             <li><a href="payments.html"><i class="fas fa-wallet"></i> <span>Payments</span></a></li>
             <li><a href="favorites.html"><i class="fas fa-heart"></i> <span>Favorites</span></a></li>
             <li><a href="settings.html"><i class="fas fa-cog"></i> <span>Settings</span></a></li>
-            <li><a href="logout.html"><i class="fas fa-sign-out-alt"></i> <span>Log Out</span></a></li>
+            <li><a href="{{ route('logout')}}"><i class="fas fa-sign-out-alt"></i> <span>Log Out</span></a></li>
         </ul>
     </aside>
     
